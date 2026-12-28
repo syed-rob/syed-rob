@@ -2,7 +2,7 @@
 
 I'm a sophomore at **Carnegie Mellon University** (B.S. in Computational Neuroscience & Biomedical Engineering, May 2029), planning to transfer into Electrical & Computer Engineering. I build software that turns messy real-world signals and data into something people can use.
 
-**I'm looking for a Summer 2027 internship in software, AI, IT or engineering.** The best way to reach me is [LinkedIn](https://www.linkedin.com/in/syed-rob/).
+The best way to reach me is [LinkedIn](https://www.linkedin.com/in/syed-rob/).
 
 ## Projects
 
