@@ -4,6 +4,8 @@ I'm a sophomore at **Carnegie Mellon University** (B.S. in Computational Neurosc
 
 The best way to reach me is [LinkedIn](https://www.linkedin.com/in/syed-rob/).
 
+**My website:** [syed-rob.github.io](https://syed-rob.github.io)
+
 ## Projects
 
 <table>
